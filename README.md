@@ -62,3 +62,4 @@ Set up your output folder and filenames in Preferences on day one. Everything el
 Screenshot Captor Pro is a product name used here for descriptive purposes. Windows is a trademark of Microsoft Corporation. Feature names and behavior described reflect a typical setup and may differ between versions.
 
 <!-- m:1bc22a5a3d -->
+
